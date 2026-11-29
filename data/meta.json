@@ -1,78 +1,9 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "deckshop.pro",
  "decks": [
   {
-   "name": "Hog Rider, Skeleton Barrel, Skeleton King: Evo Witch, Evo Cannon",
-   "section": "Boosted Skeleton Barrel decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "witch",
-     "form": "evo"
-    },
-    {
-     "key": "skeleton-king"
-    },
-    {
-     "key": "cannon",
-     "form": "evo"
-    },
-    {
-     "key": "hog-rider"
-    },
-    {
-     "key": "skeleton-barrel"
-    },
-    {
-     "key": "ronin"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Evo Skeleton Barrel, Hero Balloon, Evo Valkyrie: Vines",
-   "section": "Boosted Skeleton Barrel decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "skeleton-barrel",
-     "form": "evo"
-    },
-    {
-     "key": "balloon",
-     "form": "hero"
-    },
-    {
-     "key": "valkyrie",
-     "form": "evo"
-    },
-    {
-     "key": "bats"
-    },
-    {
-     "key": "firecracker"
-    },
-    {
-     "key": "goblin-gang"
-    },
-    {
-     "key": "goblin-cage"
-    },
-    {
-     "key": "vines"
-    }
-   ]
-  },
-  {
-   "name": "Evo Mortar Bait: Cannon Cart, Evo Skeleton Barrel, Hero Musketeer",
+   "name": "Evo Skeleton Barrel, Giant Skeleton, Hero Musketeer: Clone, Evo Skeleton Army",
    "section": "Boosted Skeleton Barrel decks",
    "ladder": false,
    "tt": null,
@@ -86,14 +17,48 @@
      "form": "hero"
     },
     {
-     "key": "mortar",
+     "key": "skeleton-army",
      "form": "evo"
     },
     {
-     "key": "cannon-cart"
+     "key": "giant-skeleton"
     },
     {
-     "key": "valkyrie"
+     "key": "bats"
+    },
+    {
+     "key": "electro-spirit"
+    },
+    {
+     "key": "clone"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "Skeleton Barrel, Wall Breakers, Mighty Miner: Evo Royal Recruits, Evo Firecracker, Dagger Duchess",
+   "section": "Boosted Skeleton Barrel decks",
+   "ladder": false,
+   "tt": 2,
+   "cards": [
+    {
+     "key": "royal-recruits",
+     "form": "evo"
+    },
+    {
+     "key": "mighty-miner"
+    },
+    {
+     "key": "firecracker",
+     "form": "evo"
+    },
+    {
+     "key": "skeleton-barrel"
+    },
+    {
+     "key": "wall-breakers"
     },
     {
      "key": "goblin-gang"
@@ -102,29 +67,99 @@
      "key": "arrows"
     },
     {
-     "key": "barbarian-barrel"
+     "key": "the-log"
     }
    ]
   },
   {
-   "name": "Log Bait: Skeleton Barrel, Dart Goblin, Evo Goblin Barrel, Hero Valkyrie",
+   "name": "Hyperbait: Evo Royal Ghost, Rascals, Evo Skeleton Barrel, Hero Barbarian Barrel",
    "section": "Boosted Skeleton Barrel decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "goblin-barrel",
+     "key": "skeleton-barrel",
      "form": "evo"
     },
     {
-     "key": "valkyrie",
+     "key": "barbarian-barrel",
      "form": "hero"
+    },
+    {
+     "key": "royal-ghost",
+     "form": "evo"
+    },
+    {
+     "key": "suspicious-bush"
+    },
+    {
+     "key": "rascals"
+    },
+    {
+     "key": "dart-goblin"
+    },
+    {
+     "key": "bomb-tower"
+    },
+    {
+     "key": "fireball"
+    }
+   ]
+  },
+  {
+   "name": "Hog Rider, Skeleton Barrel, Hero Giant: Freeze, Hero Knight, Evo Firecracker",
+   "section": "Boosted Skeleton Barrel decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "firecracker",
+     "form": "evo"
+    },
+    {
+     "key": "giant",
+     "form": "hero"
+    },
+    {
+     "key": "knight",
+     "form": "hero"
+    },
+    {
+     "key": "hog-rider"
     },
     {
      "key": "skeleton-barrel"
     },
     {
-     "key": "princess"
+     "key": "cannon"
+    },
+    {
+     "key": "freeze"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Skeleton Barrel, Suspicious Bush, Evo Mega Knight",
+   "section": "Boosted Skeleton Barrel decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "skeleton-barrel",
+     "form": "evo"
+    },
+    {
+     "key": "suspicious-bush"
+    },
+    {
+     "key": "mega-knight",
+     "form": "evo"
+    },
+    {
+     "key": "bats"
     },
     {
      "key": "dart-goblin"
@@ -133,60 +168,60 @@
      "key": "goblin-gang"
     },
     {
-     "key": "inferno-tower"
+     "key": "cannon"
     },
     {
-     "key": "the-log"
+     "key": "arrows"
     }
    ]
   },
   {
-   "name": "Evo Goblin Barrel, Evo Skeleton Barrel, Prince: Hero Goblins",
-   "section": "Boosted Skeleton Barrel decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "goblin-barrel",
-     "form": "evo"
-    },
-    {
-     "key": "goblins",
-     "form": "hero"
-    },
-    {
-     "key": "skeleton-barrel",
-     "form": "evo"
-    },
-    {
-     "key": "prince"
-    },
-    {
-     "key": "rascals"
-    },
-    {
-     "key": "princess"
-    },
-    {
-     "key": "mirror"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Golem, Hero Mini P.E.K.K.A, Evo Musketeer: Evo Baby Dragon",
+   "name": "Golem Beatdown: Elixir Collector, Battle Healer, Evo Lumberjack, Evo Electro Dragon, Hero Barbarian Barrel",
    "section": "Boosted Golem decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "musketeer",
+     "key": "lumberjack",
      "form": "evo"
     },
     {
-     "key": "mini-pekka",
+     "key": "barbarian-barrel",
+     "form": "hero"
+    },
+    {
+     "key": "electro-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "golem"
+    },
+    {
+     "key": "battle-healer"
+    },
+    {
+     "key": "night-witch"
+    },
+    {
+     "key": "elixir-collector"
+    },
+    {
+     "key": "tornado"
+    }
+   ]
+  },
+  {
+   "name": "Golem Beatdown: Lightning, Night Witch, Evo Lumberjack, Evo Baby Dragon, Hero Mega Minion",
+   "section": "Boosted Golem decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "lumberjack",
+     "form": "evo"
+    },
+    {
+     "key": "mega-minion",
      "form": "hero"
     },
     {
@@ -197,56 +232,56 @@
      "key": "golem"
     },
     {
-     "key": "minions"
+     "key": "night-witch"
     },
     {
-     "key": "goblins"
+     "key": "guards"
+    },
+    {
+     "key": "lightning"
     },
     {
      "key": "arrows"
-    },
-    {
-     "key": "barbarian-barrel"
     }
    ]
   },
   {
-   "name": "Golem Beatdown: Night Witch, Hero Ice Wizard, Evo Electro Dragon, Evo Goblin Cage, Royal Chef",
+   "name": "Golem Beatdown: Night Witch, Evo Baby Dragon, Hero Mega Minion, Evo Zap",
    "section": "Boosted Golem decks",
    "ladder": false,
-   "tt": 4,
+   "tt": null,
    "cards": [
     {
-     "key": "electro-dragon",
+     "key": "baby-dragon",
      "form": "evo"
     },
     {
-     "key": "ice-wizard",
+     "key": "mega-minion",
      "form": "hero"
     },
     {
-     "key": "goblin-cage",
+     "key": "zap",
      "form": "evo"
     },
     {
      "key": "golem"
     },
     {
-     "key": "lumberjack"
+     "key": "mini-pekka"
     },
     {
      "key": "night-witch"
     },
     {
-     "key": "arrows"
+     "key": "poison"
     },
     {
-     "key": "zap"
+     "key": "the-log"
     }
    ]
   },
   {
-   "name": "Golem, Evo Elite Barbarians, Hero Mini P.E.K.K.A: Lightning, Evo Bomber, Royal Chef",
+   "name": "Golem Beatdown: Night Witch, Evo Elite Barbarians, Hero Mini P.E.K.K.A, Evo Zap, Royal Chef",
    "section": "Boosted Golem decks",
    "ladder": false,
    "tt": 4,
@@ -260,195 +295,89 @@
      "form": "hero"
     },
     {
-     "key": "bomber",
+     "key": "zap",
      "form": "evo"
     },
     {
      "key": "golem"
-    },
-    {
-     "key": "phoenix"
     },
     {
      "key": "night-witch"
     },
     {
-     "key": "lightning"
+     "key": "mega-minion"
     },
     {
-     "key": "zap"
+     "key": "bomber"
+    },
+    {
+     "key": "arrows"
     }
    ]
   },
   {
-   "name": "Golem Beatdown: Elixir Collector, Battle Healer, Hero Mini P.E.K.K.A, Evo Witch, Evo Baby Dragon",
+   "name": "Golem Clone: Evo Lumberjack, Evo Bats",
    "section": "Boosted Golem decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "witch",
-     "form": "evo"
-    },
-    {
-     "key": "mini-pekka",
-     "form": "hero"
-    },
-    {
-     "key": "baby-dragon",
+     "key": "lumberjack",
      "form": "evo"
     },
     {
      "key": "golem"
     },
     {
-     "key": "battle-healer"
-    },
-    {
-     "key": "elixir-collector"
-    },
-    {
-     "key": "vines"
-    },
-    {
-     "key": "barbarian-barrel"
-    }
-   ]
-  },
-  {
-   "name": "Balloon, Golem, Evo Wizard: Rage, Hero Electro Wizard, Evo Minion Horde",
-   "section": "Boosted Golem decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "wizard",
+     "key": "bats",
      "form": "evo"
     },
     {
-     "key": "electro-wizard",
-     "form": "hero"
+     "key": "night-witch"
     },
     {
-     "key": "minion-horde",
-     "form": "evo"
-    },
-    {
-     "key": "balloon"
-    },
-    {
-     "key": "golem"
+     "key": "baby-dragon"
     },
     {
      "key": "skeleton-army"
     },
     {
+     "key": "clone"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Elixir Golem, P.E.K.K.A, Hero Valkyrie: Rage, Evo Witch, Evo Skeleton Army",
+   "section": "Boosted Elixir Golem decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "witch",
+     "form": "evo"
+    },
+    {
+     "key": "valkyrie",
+     "form": "hero"
+    },
+    {
+     "key": "skeleton-army",
+     "form": "evo"
+    },
+    {
+     "key": "elixir-golem"
+    },
+    {
+     "key": "pekka"
+    },
+    {
+     "key": "firecracker"
+    },
+    {
      "key": "rage"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Elixir Golem, Dark Prince, Hero Ice Wizard: Evo Witch, Evo Electro Dragon",
-   "section": "Boosted Elixir Golem decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "witch",
-     "form": "evo"
-    },
-    {
-     "key": "ice-wizard",
-     "form": "hero"
-    },
-    {
-     "key": "electro-dragon",
-     "form": "evo"
-    },
-    {
-     "key": "elixir-golem"
-    },
-    {
-     "key": "dark-prince"
-    },
-    {
-     "key": "guards"
-    },
-    {
-     "key": "tornado"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Elixir Golem, Evo Mega Knight, Hero Valkyrie: Evo Furnace",
-   "section": "Boosted Elixir Golem decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "mega-knight",
-     "form": "evo"
-    },
-    {
-     "key": "valkyrie",
-     "form": "hero"
-    },
-    {
-     "key": "furnace",
-     "form": "evo"
-    },
-    {
-     "key": "elixir-golem"
-    },
-    {
-     "key": "witch"
-    },
-    {
-     "key": "flying-machine"
-    },
-    {
-     "key": "arrows"
-    },
-    {
-     "key": "zap"
-    }
-   ]
-  },
-  {
-   "name": "Elixir Golem, Royal Ghost, Hero Valkyrie: Lightning, Evo Witch, Evo Electro Dragon",
-   "section": "Boosted Elixir Golem decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "witch",
-     "form": "evo"
-    },
-    {
-     "key": "valkyrie",
-     "form": "hero"
-    },
-    {
-     "key": "electro-dragon",
-     "form": "evo"
-    },
-    {
-     "key": "elixir-golem"
-    },
-    {
-     "key": "royal-ghost"
-    },
-    {
-     "key": "goblin-gang"
-    },
-    {
-     "key": "lightning"
     },
     {
      "key": "arrows"
@@ -490,146 +419,110 @@
    ]
   },
   {
-   "name": "Elixir Golem, Sparky, Evo Valkyrie: Hero Wizard, Evo Musketeer",
+   "name": "Elixir Golem Healer: Evo Electro Dragon, Rage, Hero Knight, Evo Inferno Dragon",
    "section": "Boosted Elixir Golem decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "valkyrie",
+     "key": "inferno-dragon",
      "form": "evo"
     },
     {
-     "key": "wizard",
+     "key": "knight",
      "form": "hero"
     },
     {
-     "key": "musketeer",
+     "key": "electro-dragon",
      "form": "evo"
     },
     {
      "key": "elixir-golem"
     },
     {
-     "key": "sparky"
+     "key": "battle-healer"
     },
     {
-     "key": "skeleton-army"
+     "key": "rage"
     },
     {
-     "key": "inferno-tower"
+     "key": "fireball"
     },
     {
-     "key": "zap"
+     "key": "arrows"
     }
    ]
   },
   {
-   "name": "Evo Electro Giant Control: Bowler, Lightning, Evo Baby Dragon, Hero Barbarian Barrel",
-   "section": "Boosted Electro Giant decks",
+   "name": "Elixir Golem, Evo Mega Knight, Evo Witch: Void",
+   "section": "Boosted Elixir Golem decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "electro-giant",
+     "key": "mega-knight",
      "form": "evo"
     },
     {
-     "key": "barbarian-barrel",
-     "form": "hero"
+     "key": "elixir-golem"
     },
     {
-     "key": "baby-dragon",
+     "key": "witch",
      "form": "evo"
     },
     {
-     "key": "bowler"
+     "key": "furnace"
     },
     {
-     "key": "skeletons"
+     "key": "bats"
     },
     {
-     "key": "goblin-hut"
+     "key": "firecracker"
     },
     {
-     "key": "lightning"
+     "key": "goblin-gang"
     },
     {
-     "key": "tornado"
+     "key": "void"
     }
    ]
   },
   {
-   "name": "Evo Electro Giant, Mini P.E.K.K.A, Dark Prince: Hero Electro Wizard, Evo Inferno Dragon",
-   "section": "Boosted Electro Giant decks",
+   "name": "Elixir Golem, Boss Bandit, Mini P.E.K.K.A: Evo Wizard, Evo Firecracker",
+   "section": "Boosted Elixir Golem decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "electro-giant",
+     "key": "wizard",
      "form": "evo"
     },
     {
-     "key": "electro-wizard",
-     "form": "hero"
+     "key": "boss-bandit"
     },
     {
-     "key": "inferno-dragon",
+     "key": "firecracker",
      "form": "evo"
+    },
+    {
+     "key": "elixir-golem"
     },
     {
      "key": "mini-pekka"
     },
     {
-     "key": "dark-prince"
+     "key": "baby-dragon"
     },
     {
-     "key": "cannon"
+     "key": "inferno-tower"
     },
     {
-     "key": "tornado"
-    },
-    {
-     "key": "the-log"
+     "key": "barbarian-barrel"
     }
    ]
   },
   {
-   "name": "Evo Electro Giant Control: Golden Knight, Bowler, Evo Baby Dragon",
-   "section": "Boosted Electro Giant decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "electro-giant",
-     "form": "evo"
-    },
-    {
-     "key": "golden-knight"
-    },
-    {
-     "key": "baby-dragon",
-     "form": "evo"
-    },
-    {
-     "key": "bowler"
-    },
-    {
-     "key": "mega-minion"
-    },
-    {
-     "key": "goblin-cage"
-    },
-    {
-     "key": "lightning"
-    },
-    {
-     "key": "tornado"
-    }
-   ]
-  },
-  {
-   "name": "Evo Electro Giant, Hero Mini P.E.K.K.A, Minions: Lightning, Evo Bomber",
+   "name": "Evo Electro Giant, Hero Mini P.E.K.K.A, Evo Electro Dragon",
    "section": "Boosted Electro Giant decks",
    "ladder": false,
    "tt": null,
@@ -643,23 +536,128 @@
      "form": "hero"
     },
     {
-     "key": "bomber",
+     "key": "electro-dragon",
      "form": "evo"
     },
     {
-     "key": "minions"
+     "key": "baby-dragon"
     },
     {
-     "key": "skeleton-army"
+     "key": "goblin-gang"
     },
     {
-     "key": "inferno-tower"
+     "key": "skeletons"
+    },
+    {
+     "key": "arrows"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "Evo Electro Giant Control: Hero Bowler, Lightning, Evo Baby Dragon",
+   "section": "Boosted Electro Giant decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "electro-giant",
+     "form": "evo"
+    },
+    {
+     "key": "bowler",
+     "form": "hero"
+    },
+    {
+     "key": "baby-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "skeletons"
+    },
+    {
+     "key": "goblin-cage"
     },
     {
      "key": "lightning"
     },
     {
+     "key": "tornado"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "Evo Mortar, Evo Electro Giant, Ronin: Hero Wizard",
+   "section": "Boosted Electro Giant decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "mortar",
+     "form": "evo"
+    },
+    {
+     "key": "wizard",
+     "form": "hero"
+    },
+    {
+     "key": "electro-giant",
+     "form": "evo"
+    },
+    {
+     "key": "ronin"
+    },
+    {
+     "key": "inferno-dragon"
+    },
+    {
+     "key": "guards"
+    },
+    {
+     "key": "tornado"
+    },
+    {
      "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Electro Giant Control: Bowler, Evo Royal Recruits, Hero Mega Minion, Dagger Duchess",
+   "section": "Boosted Electro Giant decks",
+   "ladder": false,
+   "tt": 2,
+   "cards": [
+    {
+     "key": "electro-giant",
+     "form": "evo"
+    },
+    {
+     "key": "mega-minion",
+     "form": "hero"
+    },
+    {
+     "key": "royal-recruits",
+     "form": "evo"
+    },
+    {
+     "key": "bowler"
+    },
+    {
+     "key": "spear-goblins"
+    },
+    {
+     "key": "ice-spirit"
+    },
+    {
+     "key": "tornado"
+    },
+    {
+     "key": "the-log"
     }
    ]
   },
@@ -699,13 +697,153 @@
    ]
   },
   {
-   "name": "LavaLoon: Lightning, Evo Furnace, Evo Barbarians, Hero Mega Minion",
+   "name": "LavaLoon: Skeleton Army, Hero Balloon, Hero Mega Minion, Evo Zap",
    "section": "Boosted Lava Hound decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "furnace",
+     "key": "zap",
+     "form": "evo"
+    },
+    {
+     "key": "balloon",
+     "form": "hero"
+    },
+    {
+     "key": "mega-minion",
+     "form": "hero"
+    },
+    {
+     "key": "lava-hound"
+    },
+    {
+     "key": "minions"
+    },
+    {
+     "key": "skeleton-army"
+    },
+    {
+     "key": "tombstone"
+    },
+    {
+     "key": "fireball"
+    }
+   ]
+  },
+  {
+   "name": "Minion Giant, Lava Hound, Hero Valkyrie: Lightning, Evo Baby Dragon, Hero Mega Minion",
+   "section": "Boosted Lava Hound decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "baby-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "valkyrie",
+     "form": "hero"
+    },
+    {
+     "key": "mega-minion",
+     "form": "hero"
+    },
+    {
+     "key": "minion-giant"
+    },
+    {
+     "key": "lava-hound"
+    },
+    {
+     "key": "tombstone"
+    },
+    {
+     "key": "lightning"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "LavaLoon: Lightning, Hero Balloon, Evo Baby Dragon, Hero Mega Minion",
+   "section": "Boosted Lava Hound decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "baby-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "balloon",
+     "form": "hero"
+    },
+    {
+     "key": "mega-minion",
+     "form": "hero"
+    },
+    {
+     "key": "lava-hound"
+    },
+    {
+     "key": "barbarians"
+    },
+    {
+     "key": "tombstone"
+    },
+    {
+     "key": "lightning"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "LavaLoon: Skeleton Dragons, Hero Balloon, Evo Valkyrie, Hero Mega Minion",
+   "section": "Boosted Lava Hound decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "valkyrie",
+     "form": "evo"
+    },
+    {
+     "key": "balloon",
+     "form": "hero"
+    },
+    {
+     "key": "mega-minion",
+     "form": "hero"
+    },
+    {
+     "key": "lava-hound"
+    },
+    {
+     "key": "skeleton-dragons"
+    },
+    {
+     "key": "tombstone"
+    },
+    {
+     "key": "arrows"
+    },
+    {
+     "key": "zap"
+    }
+   ]
+  },
+  {
+   "name": "LavaLoon: Skeleton Dragons, Evo Lumberjack, Evo Barbarians, Hero Mega Minion",
+   "section": "Boosted Lava Hound decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "lumberjack",
      "form": "evo"
     },
     {
@@ -723,77 +861,7 @@
      "key": "lava-hound"
     },
     {
-     "key": "tombstone"
-    },
-    {
-     "key": "lightning"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Miner, Lava Hound, Spirit Empress: Goblin Curse, Hero Valkyrie, Evo Goblin Cage, Evo Zap",
-   "section": "Boosted Lava Hound decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "goblin-cage",
-     "form": "evo"
-    },
-    {
-     "key": "valkyrie",
-     "form": "hero"
-    },
-    {
-     "key": "zap",
-     "form": "evo"
-    },
-    {
-     "key": "miner"
-    },
-    {
-     "key": "lava-hound"
-    },
-    {
-     "key": "spirit-empress"
-    },
-    {
-     "key": "flying-machine"
-    },
-    {
-     "key": "goblin-curse"
-    }
-   ]
-  },
-  {
-   "name": "LavaLoon: Miner, Evo Inferno Dragon, Hero Balloon, Evo Barbarians",
-   "section": "Boosted Lava Hound decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "barbarians",
-     "form": "evo"
-    },
-    {
-     "key": "balloon",
-     "form": "hero"
-    },
-    {
-     "key": "inferno-dragon",
-     "form": "evo"
-    },
-    {
-     "key": "miner"
-    },
-    {
-     "key": "lava-hound"
-    },
-    {
-     "key": "bats"
+     "key": "skeleton-dragons"
     },
     {
      "key": "fireball"
@@ -804,77 +872,7 @@
    ]
   },
   {
-   "name": "LavaLoon: Skeleton Dragons, Hero Balloon, Evo Barbarians, Evo Zap",
-   "section": "Boosted Lava Hound decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "barbarians",
-     "form": "evo"
-    },
-    {
-     "key": "balloon",
-     "form": "hero"
-    },
-    {
-     "key": "zap",
-     "form": "evo"
-    },
-    {
-     "key": "lava-hound"
-    },
-    {
-     "key": "skeleton-dragons"
-    },
-    {
-     "key": "mega-minion"
-    },
-    {
-     "key": "tombstone"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Lava Hound, Spirit Empress, Evo Valkyrie: Lightning, Evo Baby Dragon, Hero Mega Minion",
-   "section": "Boosted Lava Hound decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "valkyrie",
-     "form": "evo"
-    },
-    {
-     "key": "mega-minion",
-     "form": "hero"
-    },
-    {
-     "key": "baby-dragon",
-     "form": "evo"
-    },
-    {
-     "key": "lava-hound"
-    },
-    {
-     "key": "spirit-empress"
-    },
-    {
-     "key": "tombstone"
-    },
-    {
-     "key": "lightning"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Evo Goblin Giant Sparky: Hero Dark Prince, Evo Zap",
+   "name": "Evo Goblin Giant Sparky: Hero Mini P.E.K.K.A, Evo Zap",
    "section": "Boosted Goblin Giant decks",
    "ladder": false,
    "tt": null,
@@ -884,15 +882,12 @@
      "form": "evo"
     },
     {
-     "key": "dark-prince",
+     "key": "mini-pekka",
      "form": "hero"
     },
     {
      "key": "zap",
      "form": "evo"
-    },
-    {
-     "key": "elite-barbarians"
     },
     {
      "key": "sparky"
@@ -901,10 +896,13 @@
      "key": "electro-wizard"
     },
     {
-     "key": "mother-witch"
+     "key": "skeletons"
     },
     {
-     "key": "heal-spirit"
+     "key": "electro-spirit"
+    },
+    {
+     "key": "lightning"
     }
    ]
   },
@@ -934,6 +932,41 @@
     },
     {
      "key": "minions"
+    },
+    {
+     "key": "rage"
+    },
+    {
+     "key": "fireball"
+    }
+   ]
+  },
+  {
+   "name": "Evo Goblin Giant Sparky EBarbs: Hero Dark Prince, Evo Zap",
+   "section": "Boosted Goblin Giant decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "goblin-giant",
+     "form": "evo"
+    },
+    {
+     "key": "dark-prince",
+     "form": "hero"
+    },
+    {
+     "key": "zap",
+     "form": "evo"
+    },
+    {
+     "key": "elite-barbarians"
+    },
+    {
+     "key": "sparky"
+    },
+    {
+     "key": "electro-wizard"
     },
     {
      "key": "heal-spirit"
@@ -979,7 +1012,7 @@
    ]
   },
   {
-   "name": "Evo Goblin Giant Sparky: Dark Prince, Evo Hunter, Hero Mega Minion",
+   "name": "Evo Goblin Giant Sparky: Dark Prince, Hero Mega Minion, Evo Giant Snowball",
    "section": "Boosted Goblin Giant decks",
    "ladder": false,
    "tt": null,
@@ -993,7 +1026,7 @@
      "form": "hero"
     },
     {
-     "key": "hunter",
+     "key": "giant-snowball",
      "form": "evo"
     },
     {
@@ -1003,42 +1036,41 @@
      "key": "dark-prince"
     },
     {
+     "key": "hunter"
+    },
+    {
      "key": "lightning"
     },
     {
      "key": "barbarian-barrel"
-    },
-    {
-     "key": "giant-snowball"
     }
    ]
   },
   {
-   "name": "Evo Goblin Giant Sparky: Hero Mini P.E.K.K.A, Evo Minion Horde",
-   "section": "Boosted Goblin Giant decks",
-   "ladder": false,
+   "name": "Evo Battle Ram Bridge Spam: Golden Knight, Ronin, Evo Royal Ghost",
+   "section": "Updated New Meta! decks",
+   "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "goblin-giant",
+     "key": "battle-ram",
      "form": "evo"
     },
     {
-     "key": "mini-pekka",
-     "form": "hero"
+     "key": "golden-knight"
     },
     {
-     "key": "minion-horde",
+     "key": "royal-ghost",
      "form": "evo"
     },
     {
-     "key": "sparky"
+     "key": "ronin"
     },
     {
-     "key": "bats"
+     "key": "electro-wizard"
     },
     {
-     "key": "skeleton-army"
+     "key": "mother-witch"
     },
     {
      "key": "fireball"
@@ -1049,41 +1081,41 @@
    ]
   },
   {
-   "name": "Goblin Barrel, Evo Mega Knight, P.E.K.K.A: Evo Wizard",
+   "name": "Evo Skeleton Barrel, Evo Mortar, Knight",
    "section": "Updated New Meta! decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "mega-knight",
+     "key": "skeleton-barrel",
      "form": "evo"
     },
     {
-     "key": "goblin-barrel"
+     "key": "knight"
     },
     {
-     "key": "wizard",
+     "key": "mortar",
      "form": "evo"
     },
     {
-     "key": "pekka"
+     "key": "musketeer"
     },
     {
-     "key": "mini-pekka"
+     "key": "skeleton-dragons"
     },
     {
-     "key": "baby-dragon"
+     "key": "skeletons"
     },
     {
-     "key": "minion-horde"
+     "key": "fireball"
     },
     {
-     "key": "the-log"
+     "key": "barbarian-barrel"
     }
    ]
   },
   {
-   "name": "Royal Giant: Fireball, Evo Valkyrie, Evo Hunter",
+   "name": "Splashyard with Evo Valkyrie, Tombstone: Evo Baby Dragon, Hero Barbarian Barrel",
    "section": "Updated New Meta! decks",
    "ladder": true,
    "tt": null,
@@ -1093,57 +1125,59 @@
      "form": "evo"
     },
     {
-     "key": "royal-giant"
+     "key": "barbarian-barrel",
+     "form": "hero"
     },
     {
-     "key": "hunter",
-     "form": "evo"
-    },
-    {
-     "key": "witch"
-    },
-    {
-     "key": "skeletons"
-    },
-    {
-     "key": "ice-spirit"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Graveyard Control: Goblin Hut, Evo Knight, Evo Skeletons",
-   "section": "Updated New Meta! decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "knight",
+     "key": "baby-dragon",
      "form": "evo"
     },
     {
      "key": "graveyard"
     },
     {
-     "key": "skeletons",
-     "form": "evo"
-    },
-    {
      "key": "ice-wizard"
     },
     {
-     "key": "furnace"
-    },
-    {
-     "key": "goblin-hut"
+     "key": "tombstone"
     },
     {
      "key": "poison"
+    },
+    {
+     "key": "tornado"
+    }
+   ]
+  },
+  {
+   "name": "Evo Battle Ram, Giant Skeleton, Evo Elite Barbarians: Vines, Hero Ice Wizard",
+   "section": "Updated New Meta! decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "battle-ram",
+     "form": "evo"
+    },
+    {
+     "key": "ice-wizard",
+     "form": "hero"
+    },
+    {
+     "key": "elite-barbarians",
+     "form": "evo"
+    },
+    {
+     "key": "giant-skeleton"
+    },
+    {
+     "key": "mother-witch"
+    },
+    {
+     "key": "zappies"
+    },
+    {
+     "key": "vines"
     },
     {
      "key": "barbarian-barrel"
@@ -1151,13 +1185,48 @@
    ]
   },
   {
-   "name": "Graveyard, Giant Skeleton, Hero Bowler: Evo Witch, Evo Giant Snowball",
+   "name": "LumberLoon: Evo Lumberjack, Hero Ice Wizard, Evo Baby Dragon",
    "section": "Updated New Meta! decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "witch",
+     "key": "lumberjack",
+     "form": "evo"
+    },
+    {
+     "key": "ice-wizard",
+     "form": "hero"
+    },
+    {
+     "key": "baby-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "balloon"
+    },
+    {
+     "key": "dart-goblin"
+    },
+    {
+     "key": "guards"
+    },
+    {
+     "key": "tesla"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Battle Ram, Giant Skeleton, Evo Lumberjack: Hero Bowler",
+   "section": "Seasonal Arena I decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "battle-ram",
      "form": "evo"
     },
     {
@@ -1165,20 +1234,20 @@
      "form": "hero"
     },
     {
-     "key": "giant-snowball",
+     "key": "lumberjack",
      "form": "evo"
-    },
-    {
-     "key": "graveyard"
     },
     {
      "key": "giant-skeleton"
     },
     {
-     "key": "zappies"
+     "key": "bandit"
     },
     {
-     "key": "guards"
+     "key": "mother-witch"
+    },
+    {
+     "key": "zappies"
     },
     {
      "key": "arrows"
@@ -1211,6 +1280,76 @@
     },
     {
      "key": "bandit"
+    },
+    {
+     "key": "rocket"
+    },
+    {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "Evo Battle Ram, Giant Skeleton, Evo Lumberjack: Hero Ice Wizard",
+   "section": "Seasonal Arena I decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "battle-ram",
+     "form": "evo"
+    },
+    {
+     "key": "ice-wizard",
+     "form": "hero"
+    },
+    {
+     "key": "lumberjack",
+     "form": "evo"
+    },
+    {
+     "key": "giant-skeleton"
+    },
+    {
+     "key": "bandit"
+    },
+    {
+     "key": "furnace"
+    },
+    {
+     "key": "heal-spirit"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Skeleton Barrel, Suspicious Bush, Rascals: Rocket, Evo Dart Goblin, Hero Goblins",
+   "section": "Seasonal Arena I decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "skeleton-barrel",
+     "form": "evo"
+    },
+    {
+     "key": "goblins",
+     "form": "hero"
+    },
+    {
+     "key": "dart-goblin",
+     "form": "evo"
+    },
+    {
+     "key": "suspicious-bush"
+    },
+    {
+     "key": "rascals"
+    },
+    {
+     "key": "royal-ghost"
     },
     {
      "key": "rocket"
@@ -1256,111 +1395,6 @@
    ]
   },
   {
-   "name": "Evo Royal Hogs, Giant Skeleton, Evo Royal Ghost: Hero Electro Wizard",
-   "section": "Seasonal Arena I decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "royal-hogs",
-     "form": "evo"
-    },
-    {
-     "key": "electro-wizard",
-     "form": "hero"
-    },
-    {
-     "key": "royal-ghost",
-     "form": "evo"
-    },
-    {
-     "key": "giant-skeleton"
-    },
-    {
-     "key": "fisherman"
-    },
-    {
-     "key": "mother-witch"
-    },
-    {
-     "key": "furnace"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Evo Battle Ram, Giant Skeleton, Evo Lumberjack: Hero Bowler",
-   "section": "Seasonal Arena I decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "battle-ram",
-     "form": "evo"
-    },
-    {
-     "key": "bowler",
-     "form": "hero"
-    },
-    {
-     "key": "lumberjack",
-     "form": "evo"
-    },
-    {
-     "key": "giant-skeleton"
-    },
-    {
-     "key": "bandit"
-    },
-    {
-     "key": "mother-witch"
-    },
-    {
-     "key": "zappies"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Three Musketeers: Elixir Collector, Bandit, Evo Elite Barbarians, Evo Royal Ghost, Hero Ice Golem",
-   "section": "Seasonal Arena I decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "elite-barbarians",
-     "form": "evo"
-    },
-    {
-     "key": "ice-golem",
-     "form": "hero"
-    },
-    {
-     "key": "royal-ghost",
-     "form": "evo"
-    },
-    {
-     "key": "three-musketeers"
-    },
-    {
-     "key": "bandit"
-    },
-    {
-     "key": "heal-spirit"
-    },
-    {
-     "key": "elixir-collector"
-    },
-    {
-     "key": "barbarian-barrel"
-    }
-   ]
-  },
-  {
    "name": "Splashyard: Evo Goblin Cage, Evo Valkyrie, Hero Barbarian Barrel, Cannoneer",
    "section": "Seasonal Arena II decks",
    "ladder": true,
@@ -1392,6 +1426,75 @@
     },
     {
      "key": "tornado"
+    }
+   ]
+  },
+  {
+   "name": "Log Bait: Dart Goblin, Evo Goblin Barrel, Hero Berserker, Evo Skeleton Army",
+   "section": "Seasonal Arena II decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "goblin-barrel",
+     "form": "evo"
+    },
+    {
+     "key": "berserker",
+     "form": "hero"
+    },
+    {
+     "key": "skeleton-army",
+     "form": "evo"
+    },
+    {
+     "key": "ice-golem"
+    },
+    {
+     "key": "princess"
+    },
+    {
+     "key": "dart-goblin"
+    },
+    {
+     "key": "inferno-tower"
+    },
+    {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "Goblin Drill Cycle: Goblin Demolisher, Poison, Evo Tesla, Evo Giant Snowball",
+   "section": "Seasonal Arena II decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "tesla",
+     "form": "evo"
+    },
+    {
+     "key": "goblin-drill"
+    },
+    {
+     "key": "giant-snowball",
+     "form": "evo"
+    },
+    {
+     "key": "goblin-demolisher"
+    },
+    {
+     "key": "knight"
+    },
+    {
+     "key": "skeletons"
+    },
+    {
+     "key": "electro-spirit"
+    },
+    {
+     "key": "poison"
     }
    ]
   },
@@ -1430,107 +1533,37 @@
    ]
   },
   {
-   "name": "Royal Hogs, Evo Mortar, Dark Prince: Hero Musketeer, Evo Mirror",
+   "name": "Evo Electro Giant, Hero Berserker, Evo Musketeer",
    "section": "Seasonal Arena II decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "mortar",
+     "key": "electro-giant",
      "form": "evo"
     },
     {
-     "key": "musketeer",
+     "key": "berserker",
      "form": "hero"
     },
     {
-     "key": "mirror",
+     "key": "musketeer",
      "form": "evo"
-    },
-    {
-     "key": "royal-hogs"
-    },
-    {
-     "key": "dark-prince"
     },
     {
      "key": "ice-spirit"
     },
     {
-     "key": "fireball"
+     "key": "heal-spirit"
     },
     {
-     "key": "barbarian-barrel"
-    }
-   ]
-  },
-  {
-   "name": "Hog Rider, Ronin, Evo Lumberjack: Lightning, Hero Ice Wizard, Evo Furnace",
-   "section": "Seasonal Arena II decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "lumberjack",
-     "form": "evo"
-    },
-    {
-     "key": "ice-wizard",
-     "form": "hero"
-    },
-    {
-     "key": "furnace",
-     "form": "evo"
-    },
-    {
-     "key": "hog-rider"
-    },
-    {
-     "key": "ronin"
-    },
-    {
-     "key": "royal-ghost"
-    },
-    {
-     "key": "lightning"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Hyperbait: Evo Royal Ghost, Rascals, Evo Skeleton Barrel, Hero Goblins",
-   "section": "Seasonal Arena II decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "skeleton-barrel",
-     "form": "evo"
-    },
-    {
-     "key": "goblins",
-     "form": "hero"
-    },
-    {
-     "key": "royal-ghost",
-     "form": "evo"
-    },
-    {
-     "key": "suspicious-bush"
-    },
-    {
-     "key": "rascals"
-    },
-    {
-     "key": "dart-goblin"
+     "key": "cannon"
     },
     {
      "key": "fireball"
     },
     {
-     "key": "barbarian-barrel"
+     "key": "tornado"
     }
    ]
   },
@@ -1570,6 +1603,75 @@
    ]
   },
   {
+   "name": "Evo Giant Double Prince: Mega Minion, Evo Zap",
+   "section": "Boosted Giant decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "giant",
+     "form": "evo"
+    },
+    {
+     "key": "prince"
+    },
+    {
+     "key": "zap",
+     "form": "evo"
+    },
+    {
+     "key": "dark-prince"
+    },
+    {
+     "key": "mega-minion"
+    },
+    {
+     "key": "bomber"
+    },
+    {
+     "key": "rage"
+    },
+    {
+     "key": "lightning"
+    }
+   ]
+  },
+  {
+   "name": "Giant Graveyard: Night Witch, Evo Musketeer, Hero Mini P.E.K.K.A, Evo Giant Snowball",
+   "section": "Boosted Giant decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "musketeer",
+     "form": "evo"
+    },
+    {
+     "key": "mini-pekka",
+     "form": "hero"
+    },
+    {
+     "key": "giant-snowball",
+     "form": "evo"
+    },
+    {
+     "key": "graveyard"
+    },
+    {
+     "key": "giant"
+    },
+    {
+     "key": "bowler"
+    },
+    {
+     "key": "night-witch"
+    },
+    {
+     "key": "vines"
+    }
+   ]
+  },
+  {
    "name": "Goblin Barrel, Hero Giant, Sparky: Hero Ice Wizard, Evo Skeleton Army",
    "section": "Boosted Giant decks",
    "ladder": false,
@@ -1605,111 +1707,6 @@
    ]
   },
   {
-   "name": "Hero Giant Graveyard: Night Witch, Evo Musketeer, Evo Giant Snowball",
-   "section": "Boosted Giant decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "musketeer",
-     "form": "evo"
-    },
-    {
-     "key": "giant",
-     "form": "hero"
-    },
-    {
-     "key": "giant-snowball",
-     "form": "evo"
-    },
-    {
-     "key": "graveyard"
-    },
-    {
-     "key": "bowler"
-    },
-    {
-     "key": "night-witch"
-    },
-    {
-     "key": "minions"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Hero Giant Graveyard: Evo Barbarians, Evo Bomber",
-   "section": "Boosted Giant decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "barbarians",
-     "form": "evo"
-    },
-    {
-     "key": "giant",
-     "form": "hero"
-    },
-    {
-     "key": "bomber",
-     "form": "evo"
-    },
-    {
-     "key": "graveyard"
-    },
-    {
-     "key": "zappies"
-    },
-    {
-     "key": "minions"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Hero Giant Sparky: Mini P.E.K.K.A, Evo Bats, Evo Zap",
-   "section": "Boosted Giant decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "bats",
-     "form": "evo"
-    },
-    {
-     "key": "giant",
-     "form": "hero"
-    },
-    {
-     "key": "zap",
-     "form": "evo"
-    },
-    {
-     "key": "sparky"
-    },
-    {
-     "key": "mini-pekka"
-    },
-    {
-     "key": "dark-prince"
-    },
-    {
-     "key": "mother-witch"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
    "name": "Miner, Evo P.E.K.K.A, Evo Executioner",
    "section": "Boosted Mirror decks",
    "ladder": false,
@@ -1740,6 +1737,40 @@
     },
     {
      "key": "zap"
+    }
+   ]
+  },
+  {
+   "name": "Golden Knight, Elite Barbarians, Lumberjack: Rage, Evo Wizard, Evo Musketeer",
+   "section": "Boosted Mirror decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "wizard",
+     "form": "evo"
+    },
+    {
+     "key": "golden-knight"
+    },
+    {
+     "key": "musketeer",
+     "form": "evo"
+    },
+    {
+     "key": "elite-barbarians"
+    },
+    {
+     "key": "lumberjack"
+    },
+    {
+     "key": "rage"
+    },
+    {
+     "key": "mirror"
+    },
+    {
+     "key": "lightning"
     }
    ]
   },
@@ -1779,37 +1810,138 @@
    ]
   },
   {
-   "name": "P.E.K.K.A, Evo Elite Barbarians, Dark Prince: Evo Executioner, Hero Electro Wizard",
+   "name": "Evo Goblin Barrel, Evo Skeleton Barrel, Prince: Hero Goblins",
    "section": "Boosted Mirror decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "elite-barbarians",
+     "key": "goblin-barrel",
      "form": "evo"
     },
     {
-     "key": "electro-wizard",
+     "key": "goblins",
      "form": "hero"
     },
     {
-     "key": "executioner",
+     "key": "skeleton-barrel",
      "form": "evo"
     },
     {
-     "key": "pekka"
+     "key": "prince"
     },
     {
-     "key": "dark-prince"
+     "key": "rascals"
+    },
+    {
+     "key": "princess"
     },
     {
      "key": "mirror"
     },
     {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "2.6 Hog Cycle: Evo Skeletons",
+   "section": "Sudden Death decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "skeletons",
+     "form": "evo"
+    },
+    {
+     "key": "hog-rider"
+    },
+    {
+     "key": "ice-golem"
+    },
+    {
+     "key": "musketeer"
+    },
+    {
+     "key": "ice-spirit"
+    },
+    {
+     "key": "cannon"
+    },
+    {
+     "key": "fireball"
+    },
+    {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "Graveyard Control: Goblin Hut, Evo Witch, Evo Knight",
+   "section": "Sudden Death decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "knight",
+     "form": "evo"
+    },
+    {
+     "key": "graveyard"
+    },
+    {
+     "key": "witch",
+     "form": "evo"
+    },
+    {
+     "key": "ice-wizard"
+    },
+    {
+     "key": "skeletons"
+    },
+    {
+     "key": "goblin-hut"
+    },
+    {
+     "key": "poison"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "LumberLoon Freeze: Bowler, Evo Electro Dragon, Evo Lumberjack",
+   "section": "Sudden Death decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "lumberjack",
+     "form": "evo"
+    },
+    {
+     "key": "balloon"
+    },
+    {
+     "key": "electro-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "bowler"
+    },
+    {
+     "key": "inferno-dragon"
+    },
+    {
+     "key": "freeze"
+    },
+    {
      "key": "tornado"
     },
     {
-     "key": "zap"
+     "key": "barbarian-barrel"
     }
    ]
   },
@@ -1848,8 +1980,40 @@
    ]
   },
   {
-   "name": "Splashyard: Evo Goblin Cage, Evo Knight",
-   "section": "Sudden Death decks",
+   "name": "Double Elixir Loon Freeze",
+   "section": "Double Elixir decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "balloon"
+    },
+    {
+     "key": "lumberjack"
+    },
+    {
+     "key": "bowler"
+    },
+    {
+     "key": "inferno-dragon"
+    },
+    {
+     "key": "electro-dragon"
+    },
+    {
+     "key": "freeze"
+    },
+    {
+     "key": "tornado"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "Electro Giant Little Prince Bowler Lightning: Evo Knight, Evo Archers",
+   "section": "Double Elixir decks",
    "ladder": false,
    "tt": null,
    "cards": [
@@ -1858,17 +2022,49 @@
      "form": "evo"
     },
     {
+     "key": "little-prince"
+    },
+    {
+     "key": "archers",
+     "form": "evo"
+    },
+    {
+     "key": "electro-giant"
+    },
+    {
+     "key": "bowler"
+    },
+    {
+     "key": "cannon"
+    },
+    {
+     "key": "lightning"
+    },
+    {
+     "key": "tornado"
+    }
+   ]
+  },
+  {
+   "name": "Splashyard with Valk, Tombstone",
+   "section": "Double Elixir decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
      "key": "graveyard"
     },
     {
-     "key": "goblin-cage",
-     "form": "evo"
+     "key": "valkyrie"
     },
     {
      "key": "ice-wizard"
     },
     {
      "key": "baby-dragon"
+    },
+    {
+     "key": "tombstone"
     },
     {
      "key": "poison"
@@ -1882,231 +2078,28 @@
    ]
   },
   {
-   "name": "Log Bait",
-   "section": "Sudden Death decks",
+   "name": "Splashyard with Bomb Tower",
+   "section": "Double Elixir decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "goblin-barrel"
+     "key": "graveyard"
     },
     {
      "key": "knight"
-    },
-    {
-     "key": "princess"
-    },
-    {
-     "key": "goblin-gang"
-    },
-    {
-     "key": "ice-spirit"
-    },
-    {
-     "key": "inferno-tower"
-    },
-    {
-     "key": "rocket"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Balloon Cycle: Miner, Evo Musketeer, Bomb Tower, Evo Skeletons",
-   "section": "Sudden Death decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "musketeer",
-     "form": "evo"
-    },
-    {
-     "key": "balloon"
-    },
-    {
-     "key": "skeletons",
-     "form": "evo"
-    },
-    {
-     "key": "miner"
-    },
-    {
-     "key": "ice-golem"
-    },
-    {
-     "key": "bomb-tower"
-    },
-    {
-     "key": "barbarian-barrel"
-    },
-    {
-     "key": "giant-snowball"
-    }
-   ]
-  },
-  {
-   "name": "3.0 X-Bow Cycle: Electro Spirit, Evo Archers, Evo Tesla",
-   "section": "Double Elixir decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "archers",
-     "form": "evo"
-    },
-    {
-     "key": "x-bow"
-    },
-    {
-     "key": "tesla",
-     "form": "evo"
-    },
-    {
-     "key": "knight"
-    },
-    {
-     "key": "skeletons"
-    },
-    {
-     "key": "electro-spirit"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "2.6 Hog Cycle: Evo Skeletons",
-   "section": "Double Elixir decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "skeletons",
-     "form": "evo"
-    },
-    {
-     "key": "hog-rider"
-    },
-    {
-     "key": "ice-golem"
-    },
-    {
-     "key": "musketeer"
-    },
-    {
-     "key": "ice-spirit"
-    },
-    {
-     "key": "cannon"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "2.6 Hog Cycle: Evo Skeletons, Evo Cannon",
-   "section": "Double Elixir decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "skeletons",
-     "form": "evo"
-    },
-    {
-     "key": "hog-rider"
-    },
-    {
-     "key": "cannon",
-     "form": "evo"
-    },
-    {
-     "key": "ice-golem"
-    },
-    {
-     "key": "musketeer"
-    },
-    {
-     "key": "ice-spirit"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Log Bait: Goblinstein, Evo Royal Recruits, Evo Goblin Barrel",
-   "section": "Triple Elixir decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "goblin-barrel",
-     "form": "evo"
-    },
-    {
-     "key": "goblinstein"
-    },
-    {
-     "key": "royal-recruits",
-     "form": "evo"
-    },
-    {
-     "key": "cannon-cart"
-    },
-    {
-     "key": "dart-goblin"
-    },
-    {
-     "key": "goblin-gang"
-    },
-    {
-     "key": "cannon"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "2v2 Evo P.E.K.K.A Balloon Freeze: Evo Electro Dragon",
-   "section": "Triple Elixir decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "pekka",
-     "form": "evo"
-    },
-    {
-     "key": "balloon"
-    },
-    {
-     "key": "electro-dragon",
-     "form": "evo"
-    },
-    {
-     "key": "lumberjack"
     },
     {
      "key": "ice-wizard"
     },
     {
-     "key": "freeze"
+     "key": "baby-dragon"
+    },
+    {
+     "key": "bomb-tower"
+    },
+    {
+     "key": "poison"
     },
     {
      "key": "tornado"
@@ -2151,35 +2144,68 @@
    ]
   },
   {
-   "name": "Infinite Elixir Giant Skeleton Graveyard Freeze: Evo Firecracker",
+   "name": "2v2 Evo P.E.K.K.A Balloon Freeze: Evo Electro Dragon",
+   "section": "Triple Elixir decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "pekka",
+     "form": "evo"
+    },
+    {
+     "key": "balloon"
+    },
+    {
+     "key": "electro-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "lumberjack"
+    },
+    {
+     "key": "ice-wizard"
+    },
+    {
+     "key": "freeze"
+    },
+    {
+     "key": "tornado"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "Splashyard: Skeleton King",
    "section": "Infinite (7x) Elixir decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "firecracker",
-     "form": "evo"
-    },
-    {
      "key": "graveyard"
     },
     {
-     "key": "giant-skeleton"
+     "key": "skeleton-king"
     },
     {
-     "key": "cannon-cart"
+     "key": "ice-wizard"
     },
     {
      "key": "baby-dragon"
     },
     {
-     "key": "freeze"
+     "key": "tombstone"
     },
     {
      "key": "poison"
     },
     {
      "key": "tornado"
+    },
+    {
+     "key": "barbarian-barrel"
     }
    ]
   },
@@ -2218,22 +2244,23 @@
    ]
   },
   {
-   "name": "LumberLoon Freeze: Bowler",
+   "name": "Infinite Elixir Giant Skeleton Graveyard Freeze: Evo Firecracker",
    "section": "Infinite (7x) Elixir decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "balloon"
+     "key": "firecracker",
+     "form": "evo"
     },
     {
-     "key": "lumberjack"
+     "key": "graveyard"
     },
     {
-     "key": "bowler"
+     "key": "giant-skeleton"
     },
     {
-     "key": "inferno-dragon"
+     "key": "cannon-cart"
     },
     {
      "key": "baby-dragon"
@@ -2242,47 +2269,47 @@
      "key": "freeze"
     },
     {
-     "key": "tornado"
+     "key": "poison"
     },
     {
-     "key": "barbarian-barrel"
+     "key": "tornado"
     }
    ]
   },
   {
-   "name": "GobGiant Sparky EBarbs",
+   "name": "Double Elixir Lava Clone",
    "section": "Ramp Up decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "goblin-giant"
+     "key": "lava-hound"
     },
     {
-     "key": "elite-barbarians"
+     "key": "lumberjack"
     },
     {
-     "key": "sparky"
+     "key": "baby-dragon"
     },
     {
-     "key": "dark-prince"
+     "key": "bats"
     },
     {
-     "key": "electro-wizard"
+     "key": "flying-machine"
     },
     {
-     "key": "heal-spirit"
+     "key": "skeleton-army"
     },
     {
-     "key": "rage"
+     "key": "clone"
     },
     {
-     "key": "zap"
+     "key": "fireball"
     }
    ]
   },
   {
-   "name": "CRL Hogs",
+   "name": "Royal Hogs Earthquake: Archer Queen, Royal Delivery, Fire Spirit",
    "section": "Ramp Up decks",
    "ladder": false,
    "tt": null,
@@ -2291,89 +2318,25 @@
      "key": "royal-hogs"
     },
     {
-     "key": "giant-skeleton"
+     "key": "archer-queen"
     },
     {
-     "key": "royal-ghost"
+     "key": "skeletons"
     },
     {
-     "key": "fisherman"
+     "key": "fire-spirit"
     },
     {
-     "key": "mother-witch"
+     "key": "cannon"
     },
     {
-     "key": "zappies"
+     "key": "earthquake"
     },
     {
-     "key": "mirror"
+     "key": "royal-delivery"
     },
     {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "PEKKA Ghost bridge spam",
-   "section": "Ramp Up decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "battle-ram"
-    },
-    {
-     "key": "pekka"
-    },
-    {
-     "key": "royal-ghost"
-    },
-    {
-     "key": "bandit"
-    },
-    {
-     "key": "electro-wizard"
-    },
-    {
-     "key": "magic-archer"
-    },
-    {
-     "key": "poison"
-    },
-    {
-     "key": "zap"
-    }
-   ]
-  },
-  {
-   "name": "Splashyard with Valk, Tombstone",
-   "section": "Ramp Up decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "graveyard"
-    },
-    {
-     "key": "valkyrie"
-    },
-    {
-     "key": "ice-wizard"
-    },
-    {
-     "key": "baby-dragon"
-    },
-    {
-     "key": "tombstone"
-    },
-    {
-     "key": "poison"
-    },
-    {
-     "key": "tornado"
-    },
-    {
-     "key": "barbarian-barrel"
+     "key": "the-log"
     }
    ]
   },
@@ -2410,63 +2373,63 @@
    ]
   },
   {
-   "name": "Double Elixir Lava Clone",
+   "name": "PEKKA Ghost bridge spam",
    "section": "Rage Challenge decks",
    "ladder": false,
    "tt": null,
    "cards": [
     {
-     "key": "lava-hound"
+     "key": "battle-ram"
+    },
+    {
+     "key": "pekka"
+    },
+    {
+     "key": "royal-ghost"
+    },
+    {
+     "key": "bandit"
+    },
+    {
+     "key": "electro-wizard"
+    },
+    {
+     "key": "magic-archer"
+    },
+    {
+     "key": "poison"
+    },
+    {
+     "key": "zap"
+    }
+   ]
+  },
+  {
+   "name": "LumberLoon Freeze: Bowler",
+   "section": "Rage Challenge decks",
+   "ladder": false,
+   "tt": null,
+   "cards": [
+    {
+     "key": "balloon"
     },
     {
      "key": "lumberjack"
     },
     {
+     "key": "bowler"
+    },
+    {
+     "key": "inferno-dragon"
+    },
+    {
      "key": "baby-dragon"
     },
     {
-     "key": "bats"
+     "key": "freeze"
     },
     {
-     "key": "flying-machine"
-    },
-    {
-     "key": "skeleton-army"
-    },
-    {
-     "key": "clone"
-    },
-    {
-     "key": "fireball"
-    }
-   ]
-  },
-  {
-   "name": "Triple Elixir eBarbs Fireball bait",
-   "section": "Rage Challenge decks",
-   "ladder": false,
-   "tt": null,
-   "cards": [
-    {
-     "key": "elite-barbarians"
-    },
-    {
-     "key": "cannon-cart"
-    },
-    {
-     "key": "mother-witch"
-    },
-    {
-     "key": "furnace"
-    },
-    {
-     "key": "flying-machine"
-    },
-    {
-     "key": "goblin-hut"
-    },
-    {
-     "key": "fireball"
+     "key": "tornado"
     },
     {
      "key": "barbarian-barrel"
@@ -2474,7 +2437,41 @@
    ]
   },
   {
-   "name": "Evo Royal Recruits Fireball Bait: Evo Firecracker, Hero Barbarian Barrel",
+   "name": "Evo Royal Hogs, Giant Skeleton, Fisherman: Hero Valkyrie",
+   "section": "Zappies decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "royal-hogs",
+     "form": "evo"
+    },
+    {
+     "key": "valkyrie",
+     "form": "hero"
+    },
+    {
+     "key": "giant-skeleton"
+    },
+    {
+     "key": "fisherman"
+    },
+    {
+     "key": "mother-witch"
+    },
+    {
+     "key": "zappies"
+    },
+    {
+     "key": "flying-machine"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Royal Recruits Fireball Bait: Evo Goblin Cage, Hero Barbarian Barrel",
    "section": "Zappies decks",
    "ladder": true,
    "tt": null,
@@ -2488,7 +2485,7 @@
      "form": "hero"
     },
     {
-     "key": "firecracker",
+     "key": "goblin-cage",
      "form": "evo"
     },
     {
@@ -2498,48 +2495,13 @@
      "key": "zappies"
     },
     {
-     "key": "heal-spirit"
+     "key": "flying-machine"
     },
     {
-     "key": "goblin-cage"
+     "key": "electro-spirit"
     },
     {
-     "key": "fireball"
-    }
-   ]
-  },
-  {
-   "name": "Evo Battle Ram Bridge Spam: Giant Skeleton, Zappies, Evo Royal Ghost, Hero Electro Wizard",
-   "section": "Zappies decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "battle-ram",
-     "form": "evo"
-    },
-    {
-     "key": "electro-wizard",
-     "form": "hero"
-    },
-    {
-     "key": "royal-ghost",
-     "form": "evo"
-    },
-    {
-     "key": "giant-skeleton"
-    },
-    {
-     "key": "bandit"
-    },
-    {
-     "key": "mother-witch"
-    },
-    {
-     "key": "zappies"
-    },
-    {
-     "key": "arrows"
+     "key": "vines"
     }
    ]
   },
@@ -2579,13 +2541,47 @@
    ]
   },
   {
-   "name": "Evo Royal Recruits Fireball Bait: Evo Royal Hogs, Hero Bowler",
+   "name": "Goblin Barrel, Evo Royal Giant, Giant Skeleton: Evo Furnace",
    "section": "Zappies decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "royal-hogs",
+     "key": "royal-giant",
+     "form": "evo"
+    },
+    {
+     "key": "goblin-barrel"
+    },
+    {
+     "key": "furnace",
+     "form": "evo"
+    },
+    {
+     "key": "giant-skeleton"
+    },
+    {
+     "key": "hunter"
+    },
+    {
+     "key": "zappies"
+    },
+    {
+     "key": "skeleton-army"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Royal Recruits Fireball Bait: Hero Bowler, Evo Goblin Cage",
+   "section": "Zappies decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "royal-recruits",
      "form": "evo"
     },
     {
@@ -2593,120 +2589,17 @@
      "form": "hero"
     },
     {
-     "key": "royal-recruits",
+     "key": "goblin-cage",
      "form": "evo"
+    },
+    {
+     "key": "royal-hogs"
     },
     {
      "key": "zappies"
     },
     {
      "key": "flying-machine"
-    },
-    {
-     "key": "electro-spirit"
-    },
-    {
-     "key": "goblin-cage"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Evo Battle Ram Bridge Spam: Golden Knight, Ronin, Evo Elite Barbarians",
-   "section": "Zappies decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "battle-ram",
-     "form": "evo"
-    },
-    {
-     "key": "golden-knight"
-    },
-    {
-     "key": "elite-barbarians",
-     "form": "evo"
-    },
-    {
-     "key": "ronin"
-    },
-    {
-     "key": "mother-witch"
-    },
-    {
-     "key": "zappies"
-    },
-    {
-     "key": "minions"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Evo Mega Knight, Evo Valkyrie, Hero Musketeer: Poison, Dagger Duchess",
-   "section": "Mega Knight decks",
-   "ladder": true,
-   "tt": 2,
-   "cards": [
-    {
-     "key": "mega-knight",
-     "form": "evo"
-    },
-    {
-     "key": "musketeer",
-     "form": "hero"
-    },
-    {
-     "key": "valkyrie",
-     "form": "evo"
-    },
-    {
-     "key": "baby-dragon"
-    },
-    {
-     "key": "flying-machine"
-    },
-    {
-     "key": "guards"
-    },
-    {
-     "key": "poison"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Ram Rider, Mega Knight, Lumberjack: Evo Royal Ghost, Evo Firecracker",
-   "section": "Mega Knight decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "royal-ghost",
-     "form": "evo"
-    },
-    {
-     "key": "ram-rider"
-    },
-    {
-     "key": "firecracker",
-     "form": "evo"
-    },
-    {
-     "key": "mega-knight"
-    },
-    {
-     "key": "lumberjack"
-    },
-    {
-     "key": "bats"
     },
     {
      "key": "arrows"
@@ -2717,7 +2610,76 @@
    ]
   },
   {
-   "name": "Log Bait: Evo Mega Knight, Dart Goblin, Hero Mini P.E.K.K.A, Evo Firecracker",
+   "name": "Goblin Barrel, Mega Knight, Evo Witch: Evo Cannon",
+   "section": "Mega Knight decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "witch",
+     "form": "evo"
+    },
+    {
+     "key": "goblin-barrel"
+    },
+    {
+     "key": "cannon",
+     "form": "evo"
+    },
+    {
+     "key": "mega-knight"
+    },
+    {
+     "key": "dart-goblin"
+    },
+    {
+     "key": "skeletons"
+    },
+    {
+     "key": "ice-spirit"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Hog Rider, Mega Knight, Hero Mini P.E.K.K.A: Evo Wizard, Evo Zap",
+   "section": "Mega Knight decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "wizard",
+     "form": "evo"
+    },
+    {
+     "key": "mini-pekka",
+     "form": "hero"
+    },
+    {
+     "key": "zap",
+     "form": "evo"
+    },
+    {
+     "key": "hog-rider"
+    },
+    {
+     "key": "mega-knight"
+    },
+    {
+     "key": "inferno-dragon"
+    },
+    {
+     "key": "guards"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Hog Rider, Evo Mega Knight, Hero Valkyrie: Evo Witch",
    "section": "Mega Knight decks",
    "ladder": true,
    "tt": null,
@@ -2727,7 +2689,42 @@
      "form": "evo"
     },
     {
-     "key": "mini-pekka",
+     "key": "valkyrie",
+     "form": "hero"
+    },
+    {
+     "key": "witch",
+     "form": "evo"
+    },
+    {
+     "key": "hog-rider"
+    },
+    {
+     "key": "knight"
+    },
+    {
+     "key": "electro-wizard"
+    },
+    {
+     "key": "skeleton-army"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Goblin Barrel, Sparky, Mega Knight: Hero Knight, Evo Barbarians, Evo Firecracker",
+   "section": "Mega Knight decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "barbarians",
+     "form": "evo"
+    },
+    {
+     "key": "knight",
      "form": "hero"
     },
     {
@@ -2738,50 +2735,156 @@
      "key": "goblin-barrel"
     },
     {
-     "key": "knight"
+     "key": "mega-knight"
     },
     {
-     "key": "dart-goblin"
+     "key": "sparky"
     },
     {
-     "key": "goblin-gang"
+     "key": "hunter"
     },
     {
-     "key": "arrows"
+     "key": "zap"
     }
    ]
   },
   {
-   "name": "Hog Rider, Evo Mega Knight, Dark Prince: Evo Zap",
+   "name": "LumberLoon: Mega Knight, Evo Lumberjack, Hero Knight, Evo Baby Dragon, Dagger Duchess",
    "section": "Mega Knight decks",
+   "ladder": true,
+   "tt": 2,
+   "cards": [
+    {
+     "key": "lumberjack",
+     "form": "evo"
+    },
+    {
+     "key": "knight",
+     "form": "hero"
+    },
+    {
+     "key": "baby-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "balloon"
+    },
+    {
+     "key": "mega-knight"
+    },
+    {
+     "key": "inferno-dragon"
+    },
+    {
+     "key": "skeleton-army"
+    },
+    {
+     "key": "zap"
+    }
+   ]
+  },
+  {
+   "name": "Evo Goblin Drill Cycle: Poison, Hero Knight, Evo Tesla",
+   "section": "Goblin Drill decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "mega-knight",
+     "key": "goblin-drill",
      "form": "evo"
     },
     {
-     "key": "hog-rider"
+     "key": "knight",
+     "form": "hero"
     },
     {
-     "key": "zap",
+     "key": "tesla",
      "form": "evo"
     },
     {
-     "key": "dark-prince"
+     "key": "bomber"
     },
     {
-     "key": "bandit"
+     "key": "goblins"
     },
     {
-     "key": "electro-wizard"
+     "key": "fire-spirit"
     },
     {
-     "key": "firecracker"
+     "key": "poison"
     },
     {
-     "key": "fireball"
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "Evo Wall Breakers, Evo Goblin Drill, Hero Valkyrie",
+   "section": "Goblin Drill decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "wall-breakers",
+     "form": "evo"
+    },
+    {
+     "key": "valkyrie",
+     "form": "hero"
+    },
+    {
+     "key": "goblin-drill",
+     "form": "evo"
+    },
+    {
+     "key": "magic-archer"
+    },
+    {
+     "key": "skeletons"
+    },
+    {
+     "key": "bomb-tower"
+    },
+    {
+     "key": "tornado"
+    },
+    {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "Evo Goblin Drill, Hero Knight, Spear Goblins: Poison, Evo Cannon",
+   "section": "Goblin Drill decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "goblin-drill",
+     "form": "evo"
+    },
+    {
+     "key": "knight",
+     "form": "hero"
+    },
+    {
+     "key": "cannon",
+     "form": "evo"
+    },
+    {
+     "key": "spear-goblins"
+    },
+    {
+     "key": "electro-spirit"
+    },
+    {
+     "key": "poison"
+    },
+    {
+     "key": "royal-delivery"
+    },
+    {
+     "key": "barbarian-barrel"
     }
    ]
   },
@@ -2820,140 +2923,37 @@
    ]
   },
   {
-   "name": "Evo Goblin Drill Cycle: Poison, Evo Tesla",
+   "name": "Evo Goblin Drill, Knight, Hero Bowler: Poison, Evo Giant Snowball",
    "section": "Goblin Drill decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
      "key": "goblin-drill",
+     "form": "evo"
+    },
+    {
+     "key": "bowler",
+     "form": "hero"
+    },
+    {
+     "key": "giant-snowball",
      "form": "evo"
     },
     {
      "key": "knight"
     },
     {
-     "key": "tesla",
-     "form": "evo"
-    },
-    {
-     "key": "bomber"
+     "key": "furnace"
     },
     {
      "key": "skeletons"
     },
     {
-     "key": "fire-spirit"
+     "key": "goblin-hut"
     },
     {
      "key": "poison"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Evo Goblin Drill, Goblin Demolisher, Knight: Hero Magic Archer, Evo Skeletons",
-   "section": "Goblin Drill decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "goblin-drill",
-     "form": "evo"
-    },
-    {
-     "key": "magic-archer",
-     "form": "hero"
-    },
-    {
-     "key": "skeletons",
-     "form": "evo"
-    },
-    {
-     "key": "goblin-demolisher"
-    },
-    {
-     "key": "knight"
-    },
-    {
-     "key": "cannon"
-    },
-    {
-     "key": "tornado"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Evo Goblin Drill, Monk, Bowler: Evo Bats",
-   "section": "Goblin Drill decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "goblin-drill",
-     "form": "evo"
-    },
-    {
-     "key": "monk"
-    },
-    {
-     "key": "bats",
-     "form": "evo"
-    },
-    {
-     "key": "bowler"
-    },
-    {
-     "key": "executioner"
-    },
-    {
-     "key": "electro-wizard"
-    },
-    {
-     "key": "goblin-cage"
-    },
-    {
-     "key": "tornado"
-    }
-   ]
-  },
-  {
-   "name": "Evo Goblin Drill Cycle: Goblin Demolisher, Poison, Hero Berserker, Evo Tesla",
-   "section": "Goblin Drill decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "goblin-drill",
-     "form": "evo"
-    },
-    {
-     "key": "berserker",
-     "form": "hero"
-    },
-    {
-     "key": "tesla",
-     "form": "evo"
-    },
-    {
-     "key": "goblin-demolisher"
-    },
-    {
-     "key": "skeletons"
-    },
-    {
-     "key": "ice-spirit"
-    },
-    {
-     "key": "poison"
-    },
-    {
-     "key": "the-log"
     }
    ]
   },
@@ -3152,75 +3152,6 @@
    ]
   },
   {
-   "name": "Elixir Golem, Sparky, Evo Elite Barbarians: Vines, Evo Executioner",
-   "section": "Best Clash Royale decks Best decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "elite-barbarians",
-     "form": "evo"
-    },
-    {
-     "key": "elixir-golem"
-    },
-    {
-     "key": "executioner",
-     "form": "evo"
-    },
-    {
-     "key": "sparky"
-    },
-    {
-     "key": "heal-spirit"
-    },
-    {
-     "key": "rage"
-    },
-    {
-     "key": "vines"
-    },
-    {
-     "key": "tornado"
-    }
-   ]
-  },
-  {
-   "name": "Minion Giant, Evo Knight, Hero Bowler: Evo Furnace",
-   "section": "Best Clash Royale decks Best decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "knight",
-     "form": "evo"
-    },
-    {
-     "key": "bowler",
-     "form": "hero"
-    },
-    {
-     "key": "furnace",
-     "form": "evo"
-    },
-    {
-     "key": "minion-giant"
-    },
-    {
-     "key": "skeletons"
-    },
-    {
-     "key": "goblin-hut"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "barbarian-barrel"
-    }
-   ]
-  },
-  {
    "name": "Evo Battle Ram, Giant Skeleton, Lumberjack: Hero Bowler, Hero Ice Wizard",
    "section": "Best Clash Royale decks Best decks",
    "ladder": true,
@@ -3256,28 +3187,24 @@
    ]
   },
   {
-   "name": "Evo Giant Sparky: Rage, Hero Mini P.E.K.K.A, Evo Elite Barbarians, Dagger Duchess",
+   "name": "Elixir Golem, Sparky, Evo Elite Barbarians: Vines, Evo Executioner",
    "section": "Best Clash Royale decks Best decks",
    "ladder": true,
-   "tt": 2,
+   "tt": null,
    "cards": [
-    {
-     "key": "giant",
-     "form": "evo"
-    },
-    {
-     "key": "mini-pekka",
-     "form": "hero"
-    },
     {
      "key": "elite-barbarians",
      "form": "evo"
     },
     {
-     "key": "sparky"
+     "key": "elixir-golem"
     },
     {
-     "key": "mother-witch"
+     "key": "executioner",
+     "form": "evo"
+    },
+    {
+     "key": "sparky"
     },
     {
      "key": "heal-spirit"
@@ -3286,49 +3213,88 @@
      "key": "rage"
     },
     {
-     "key": "zap"
+     "key": "vines"
+    },
+    {
+     "key": "tornado"
     }
    ]
   },
   {
-   "name": "Evo Skeleton Barrel, Skeleton King, Mini P.E.K.K.A: Poison, Evo Witch",
-   "section": "Skeleton King decks",
+   "name": "Giant Skeleton, Evo Lumberjack, Bandit: Hero Bowler, Evo Furnace",
+   "section": "Best Clash Royale decks Best decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "skeleton-barrel",
+     "key": "lumberjack",
      "form": "evo"
     },
     {
-     "key": "skeleton-king"
+     "key": "bowler",
+     "form": "hero"
     },
     {
-     "key": "witch",
+     "key": "furnace",
      "form": "evo"
     },
     {
-     "key": "mini-pekka"
+     "key": "giant-skeleton"
     },
     {
-     "key": "furnace"
+     "key": "bandit"
     },
     {
-     "key": "cannon"
+     "key": "electro-wizard"
     },
     {
-     "key": "poison"
+     "key": "heal-spirit"
     },
     {
-     "key": "barbarian-barrel"
+     "key": "arrows"
     }
    ]
   },
   {
-   "name": "Evo Skeleton Barrel, Suspicious Bush, Skeleton King: Evo Dart Goblin",
+   "name": "Log Bait: Evo Goblin Barrel, Hero Knight, Evo Princess, Dagger Duchess",
+   "section": "Best Clash Royale decks Best decks",
+   "ladder": true,
+   "tt": 2,
+   "cards": [
+    {
+     "key": "goblin-barrel",
+     "form": "evo"
+    },
+    {
+     "key": "knight",
+     "form": "hero"
+    },
+    {
+     "key": "princess",
+     "form": "evo"
+    },
+    {
+     "key": "goblin-gang"
+    },
+    {
+     "key": "ice-spirit"
+    },
+    {
+     "key": "inferno-tower"
+    },
+    {
+     "key": "rocket"
+    },
+    {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
+   "name": "Hyperbait: Skeleton King, Evo Skeleton Barrel, Evo Dart Goblin, Cannoneer",
    "section": "Skeleton King decks",
    "ladder": true,
-   "tt": null,
+   "tt": 1,
    "cards": [
     {
      "key": "skeleton-barrel",
@@ -3345,50 +3311,16 @@
      "key": "suspicious-bush"
     },
     {
-     "key": "flying-machine"
-    },
-    {
-     "key": "princess"
-    },
-    {
-     "key": "guards"
-    },
-    {
-     "key": "the-log"
-    }
-   ]
-  },
-  {
-   "name": "Hyperbait: Skeleton King, Evo Skeleton Barrel, Evo Skeleton Army",
-   "section": "Skeleton King decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "skeleton-barrel",
-     "form": "evo"
-    },
-    {
-     "key": "skeleton-king"
-    },
-    {
-     "key": "skeleton-army",
-     "form": "evo"
-    },
-    {
-     "key": "suspicious-bush"
-    },
-    {
-     "key": "dart-goblin"
+     "key": "goblin-gang"
     },
     {
      "key": "fire-spirit"
     },
     {
-     "key": "cannon"
+     "key": "ice-spirit"
     },
     {
-     "key": "vines"
+     "key": "the-log"
     }
    ]
   },
@@ -3427,6 +3359,108 @@
    ]
   },
   {
+   "name": "Skeleton King Graveyard control: Evo Valkyrie, Evo Inferno Dragon",
+   "section": "Skeleton King decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "valkyrie",
+     "form": "evo"
+    },
+    {
+     "key": "skeleton-king"
+    },
+    {
+     "key": "inferno-dragon",
+     "form": "evo"
+    },
+    {
+     "key": "graveyard"
+    },
+    {
+     "key": "zappies"
+    },
+    {
+     "key": "tombstone"
+    },
+    {
+     "key": "fireball"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Mortar Miner: Skeleton King, Cannon Cart, Evo Bomber, Cannoneer",
+   "section": "Skeleton King decks",
+   "ladder": true,
+   "tt": 1,
+   "cards": [
+    {
+     "key": "mortar",
+     "form": "evo"
+    },
+    {
+     "key": "skeleton-king"
+    },
+    {
+     "key": "bomber",
+     "form": "evo"
+    },
+    {
+     "key": "miner"
+    },
+    {
+     "key": "cannon-cart"
+    },
+    {
+     "key": "skeleton-dragons"
+    },
+    {
+     "key": "goblin-gang"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "Evo Skeleton Barrel, Suspicious Bush, Skeleton King: Evo Dart Goblin",
+   "section": "Skeleton King decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "skeleton-barrel",
+     "form": "evo"
+    },
+    {
+     "key": "skeleton-king"
+    },
+    {
+     "key": "dart-goblin",
+     "form": "evo"
+    },
+    {
+     "key": "suspicious-bush"
+    },
+    {
+     "key": "flying-machine"
+    },
+    {
+     "key": "princess"
+    },
+    {
+     "key": "guards"
+    },
+    {
+     "key": "the-log"
+    }
+   ]
+  },
+  {
    "name": "Evo Battle Ram, Archer Queen, Evo Lumberjack",
    "section": "Archer Queen decks",
    "ladder": true,
@@ -3461,70 +3495,70 @@
    ]
   },
   {
-   "name": "P.E.K.K.A Bridge Spam: Archer Queen, Evo Battle Ram, Hero Electro Wizard",
+   "name": "Miner Evo Wall Breakers: Evo Valkyrie",
    "section": "Archer Queen decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "battle-ram",
+     "key": "wall-breakers",
      "form": "evo"
-    },
-    {
-     "key": "electro-wizard",
-     "form": "hero"
     },
     {
      "key": "archer-queen"
     },
-    {
-     "key": "pekka"
-    },
-    {
-     "key": "dark-prince"
-    },
-    {
-     "key": "bandit"
-    },
-    {
-     "key": "fireball"
-    },
-    {
-     "key": "zap"
-    }
-   ]
-  },
-  {
-   "name": "Hog Rider, Archer Queen, Ronin: Evo Valkyrie, Evo Tesla",
-   "section": "Archer Queen decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
     {
      "key": "valkyrie",
      "form": "evo"
     },
     {
-     "key": "archer-queen"
+     "key": "miner"
     },
     {
-     "key": "tesla",
+     "key": "skeletons"
+    },
+    {
+     "key": "goblin-hut"
+    },
+    {
+     "key": "poison"
+    },
+    {
+     "key": "barbarian-barrel"
+    }
+   ]
+  },
+  {
+   "name": "Evo P.E.K.K.A Bridge Spam: Archer Queen, Evo Zap",
+   "section": "Archer Queen decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "pekka",
      "form": "evo"
     },
     {
-     "key": "hog-rider"
+     "key": "archer-queen"
     },
     {
-     "key": "ronin"
+     "key": "zap",
+     "form": "evo"
     },
     {
-     "key": "bats"
+     "key": "battle-ram"
     },
     {
-     "key": "arrows"
+     "key": "royal-ghost"
     },
     {
-     "key": "the-log"
+     "key": "bandit"
+    },
+    {
+     "key": "electro-wizard"
+    },
+    {
+     "key": "fireball"
     }
    ]
   },
@@ -3546,7 +3580,7 @@
      "form": "evo"
     },
     {
-     "key": "valkyrie"
+     "key": "guards"
     },
     {
      "key": "fire-spirit"
@@ -3563,65 +3597,97 @@
    ]
   },
   {
-   "name": "Evo Wall Breakers, Mega Knight, Archer Queen: Evo Royal Ghost",
+   "name": "LumberLoon Freeze: Hero Balloon, Evo Lumberjack",
    "section": "Archer Queen decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "wall-breakers",
+     "key": "lumberjack",
      "form": "evo"
+    },
+    {
+     "key": "balloon",
+     "form": "hero"
     },
     {
      "key": "archer-queen"
     },
     {
-     "key": "royal-ghost",
-     "form": "evo"
+     "key": "knight"
     },
     {
-     "key": "mega-knight"
+     "key": "archers"
     },
     {
-     "key": "prince"
+     "key": "cannon"
     },
     {
-     "key": "minions"
+     "key": "freeze"
     },
     {
-     "key": "arrows"
-    },
-    {
-     "key": "zap"
+     "key": "barbarian-barrel"
     }
    ]
   },
   {
-   "name": "Graveyard, Giant, Sparky",
+   "name": "Giant NW Mirror Heal",
    "section": "Interesting non-meta decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "graveyard"
-    },
-    {
      "key": "giant"
     },
     {
-     "key": "sparky"
+     "key": "night-witch"
+    },
+    {
+     "key": "mega-minion"
+    },
+    {
+     "key": "skeletons"
+    },
+    {
+     "key": "heal-spirit"
+    },
+    {
+     "key": "elixir-collector"
+    },
+    {
+     "key": "mirror"
+    },
+    {
+     "key": "arrows"
+    }
+   ]
+  },
+  {
+   "name": "4.9 Golem eBarb Wizard beatdown",
+   "section": "Interesting non-meta decks",
+   "ladder": true,
+   "tt": null,
+   "cards": [
+    {
+     "key": "golem"
+    },
+    {
+     "key": "elite-barbarians"
+    },
+    {
+     "key": "prince"
     },
     {
      "key": "wizard"
     },
     {
-     "key": "ice-wizard"
+     "key": "baby-dragon"
     },
     {
-     "key": "inferno-tower"
+     "key": "elixir-collector"
     },
     {
-     "key": "the-log"
+     "key": "tornado"
     },
     {
      "key": "zap"
@@ -3661,39 +3727,39 @@
    ]
   },
   {
-   "name": "4.9 Golem eBarb Wizard beatdown",
+   "name": "Xbow Hunter",
    "section": "Interesting non-meta decks",
    "ladder": true,
    "tt": null,
    "cards": [
     {
-     "key": "golem"
+     "key": "x-bow"
     },
     {
-     "key": "elite-barbarians"
+     "key": "ice-golem"
     },
     {
-     "key": "prince"
+     "key": "hunter"
     },
     {
-     "key": "wizard"
+     "key": "mega-minion"
     },
     {
-     "key": "baby-dragon"
+     "key": "guards"
     },
     {
-     "key": "elixir-collector"
+     "key": "ice-spirit"
     },
     {
-     "key": "tornado"
+     "key": "fireball"
     },
     {
-     "key": "zap"
+     "key": "the-log"
     }
    ]
   },
   {
-   "name": "Furnace Inferno Rocket Lightning Hog control",
+   "name": "Giant Skelly Hog Miner eBarb beatdown: Executioner",
    "section": "Interesting non-meta decks",
    "ladder": true,
    "tt": null,
@@ -3702,57 +3768,25 @@
      "key": "hog-rider"
     },
     {
-     "key": "furnace"
+     "key": "miner"
     },
     {
-     "key": "guards"
+     "key": "giant-skeleton"
     },
     {
-     "key": "goblin-gang"
+     "key": "elite-barbarians"
     },
     {
-     "key": "inferno-tower"
-    },
-    {
-     "key": "rocket"
-    },
-    {
-     "key": "lightning"
-    },
-    {
-     "key": "arrows"
-    }
-   ]
-  },
-  {
-   "name": "Giant 3M Prince beatdown",
-   "section": "Interesting non-meta decks",
-   "ladder": true,
-   "tt": null,
-   "cards": [
-    {
-     "key": "giant"
-    },
-    {
-     "key": "three-musketeers"
-    },
-    {
-     "key": "prince"
+     "key": "executioner"
     },
     {
      "key": "minions"
     },
     {
-     "key": "skeleton-army"
+     "key": "goblins"
     },
     {
-     "key": "ice-spirit"
-    },
-    {
-     "key": "elixir-collector"
-    },
-    {
-     "key": "zap"
+     "key": "tornado"
     }
    ]
   }
