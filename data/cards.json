@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "sources": [
   "official-mirror",
   "deckshop-list"
@@ -4533,7 +4533,16 @@
     "hero": null
    },
    "dsRoles": [
-    "Spell"
+    "Spell",
+    "FREE 50,000 Gold on Supercell Store!",
+    "You get bonus points. I get to keep the servers running.",
+    "Clash Royale Store",
+    "Brawl Stars",
+    "Clash of Clans",
+    "Everything you buy with code 'deckshop' (applied with the links above) will support me. Thank you! &hearts;",
+    "2× Store Points on Pass Royale until Dec 14.",
+    "&middot;",
+    "Tell me more"
    ],
    "roles": [
     "spellS",
@@ -4799,7 +4808,16 @@
     "Tornado Bait",
     "Earthquake Bait",
     "Barbarian Barrel Bait",
-    "Royal Delivery Bait"
+    "Royal Delivery Bait",
+    "FREE 50,000 Gold on Supercell Store!",
+    "You get bonus points. I get to keep the servers running.",
+    "Clash Royale Store",
+    "Brawl Stars",
+    "Clash of Clans",
+    "Everything you buy with code 'deckshop' (applied with the links above) will support me. Thank you! &hearts;",
+    "2× Store Points on Pass Royale until Dec 14.",
+    "&middot;",
+    "Tell me more"
    ],
    "roles": [
     "spellS",
